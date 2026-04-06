@@ -1,0 +1,5 @@
+{
+  "name": "NIRJA — Konkan's Sharpest Voice",
+  "description": "A real-time, voice-to-voice AI assistant with a sharp, warm Konkan personality.",
+  "requestFramePermissions": ["microphone"]
+}
